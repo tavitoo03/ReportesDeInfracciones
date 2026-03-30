@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-background: #121212;
+  --color-card: #1e1e1e;
+  --color-card-hover: #252525;
+  --color-accent-blue: #3b82f6;
+  --color-accent-green: #10b981;
+  --color-accent-pink: #f472b6;
+  --color-accent-orange: #fbbf24;
+  --color-border-subtle: rgba(255, 255, 255, 0.05);
+  
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-slate-100 antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.glass-card {
+  @apply bg-card border border-border-subtle rounded-2xl shadow-xl;
+}
+
+.pill-nav {
+  @apply bg-card/50 backdrop-blur-md border border-border-subtle rounded-full px-6 py-2 flex items-center gap-6;
+}
+
+.stat-value {
+  @apply text-2xl font-bold tracking-tight;
+}
+
+.stat-label {
+  @apply text-xs font-medium text-slate-400 uppercase tracking-widest;
+}
+
+.leaflet-container {
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+  background: #121212 !important;
+}
+
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  background: #1e1e1e !important;
+  color: #f1f5f9 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1) !important;
+}
+
+.leaflet-popup-content {
+  margin: 12px !important;
+}
